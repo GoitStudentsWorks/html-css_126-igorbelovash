@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/Style-mode/",
+    "build": "vite build --base=/html-css_126-igorbelovash/",
     "preview": "vite preview"
   },
   "devDependencies": {
